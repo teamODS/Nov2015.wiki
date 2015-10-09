@@ -1,4 +1,4 @@
-Open Data for Scotland is a **two day open data event** where you will learn, explore and create solutions to themed challenges, alongside experienced developers, designers and innovators. With an exciting range of speakers, lightning talks and break-out sessions on day one (Friday 6th November), we want participants to fully engage with this event, and take away ideas, tools and projects they can develop.
+**Open Data for Scotland is a **two day open data event** where you will learn, explore and create solutions to themed challenges, alongside experienced developers, designers and innovators. With an exciting range of speakers, lightning talks and break-out sessions on day one (Friday 6th November), we want participants to fully engage with this event, and take away ideas, tools and projects they can develop.
 
 By the end of Open Data for Scotland you will understand:
 
