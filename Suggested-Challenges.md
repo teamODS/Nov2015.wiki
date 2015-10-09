@@ -1,8 +1,8 @@
-We'll list the suggested challenges here and provide links to individual ones here.
+We are interested to hear about any challenges you face.  Suggested themes are;
 
-- [Challenge one](http://dummylink.blah)
-  - descriptive text
-- [Challenge two](http://dummylink.blah)
-  - descriptive text
-- [Challenge three](http://dummylink.blah)
-  - descriptive text
+* Health
+* Environment
+* Culture 
+* Energy
+
+Please email us at opendata@edinburgh.gov.uk we'll list the suggested challenge and provide links to individual ones here.
