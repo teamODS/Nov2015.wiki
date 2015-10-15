@@ -16,7 +16,7 @@ We are interested to hear about any challenges you face.  Below is a list of the
 **CRIME**
  * How can we help people to feel more safe in the city.
 
-Other suggested themes include **CULTURE** and **ENERGY**, if you have any challenges for any of the topics listed or have theme you would like to include, please email opendata@edinburgh.gov.uk. 
+Other suggested themes include **CULTURE** and **ENERGY**, if you have any challenges for any of the topics listed or have a theme you would like to include, please email opendata@edinburgh.gov.uk. 
 
 
 
