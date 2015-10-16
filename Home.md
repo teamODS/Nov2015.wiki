@@ -4,5 +4,7 @@ We've also published the event **[schedule](https://github.com/teamODS/Nov2015/w
 
 Please see **[Suggested Challenges](https://github.com/teamODS/Nov2015/wiki/Suggested-Challenges)** to find out how to get involved.
 
-If you haven't got your ticket yet, you can grab one [here](https://www.eventbrite.com/e/open-data-for-scotland-learn-experiment-create-tickets-18500667996?aff=erelexpcat - but be quick!
+Expect the menu on the right to grow as we approach the event, and keep checking back to see what has been added. 
+
+If you haven't got your ticket yet, you can **[grab one here](https://www.eventbrite.com/e/open-data-for-scotland-learn-experiment-create-tickets-18500667996?aff=erelexpcat)** - but be quick!
 
