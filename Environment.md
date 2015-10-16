@@ -17,7 +17,7 @@
 - how will that address your challenge?
 
 
-#### Can we mash up data sets to demonstrate the correlation between litter and socio economic factors
+#### Can we mash up data sets to demonstrate the correlation between litter and socio-economic factors?
 - what data is there?
 - who owns it?
 - how can we make it open?
@@ -26,7 +26,7 @@
 - what can we build with it?
 - how will that address your challenge?
 
-#### Presentation seat data – how can we make this meaningful to those interested in these memorials
+#### Presentation seat data – how can we make this meaningful to those interested in these memorials?
 - what data is there?
 - who owns it?
 - how can we make it open?
