@@ -33,3 +33,12 @@
 - what does it tell us?
 - what can we build with it?
 - how will that address your challenge?
+
+#### Can we produce an agile quick app that maps across voluntary org and other databases to find the best sources of advice and help, taking into account the user groups may be older or have disabilities?
+- what data is there?
+- who owns it?
+- how can we make it open?
+- what can we join it up with?
+- what does it tell us?
+- what can we build with it?
+- how will that address your challenge?
