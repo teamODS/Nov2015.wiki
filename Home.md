@@ -1,6 +1,6 @@
 This wiki is a place for us to track potential themes and challenges for the workshops at the event Open Data for Scotland.
 
-We've also published the event **[schedule]](https://github.com/teamODS/Nov2015/wiki/Schedule)** here for convenience - and we'll update that as we develop it. 
+We've also published the event **[schedule](https://github.com/teamODS/Nov2015/wiki/Schedule)** here for convenience - and we'll update that as we develop it. 
 
 Please see **[Suggested Challenges](https://github.com/teamODS/Nov2015/wiki/Suggested-Challenges)** to find out how to get involved.
 
