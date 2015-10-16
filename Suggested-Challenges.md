@@ -1,10 +1,7 @@
 We are interested to hear about any challenges you face.  Below is a list of themes and suggested challenges submitted. Please email us at opendata@edinburgh.gov.uk we'll list your suggestions.
 
-**HEALTH**
- * How do we encourage people to take up physical activity.
- * What solution can we find to encourage people to walk or cycle more.
- * How can we educate more people eat more healthily and grow their own fruit and veg and .
- * How can we use data to improve people’s health – what types of data do we need ?
+*[HEALTH](https://github.com/teamODS/Nov2015/wiki/Health)*
+
 
 **ENVIRONMENT**
  * How can we encourage people to collect more information about species in the city.
