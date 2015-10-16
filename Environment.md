@@ -7,3 +7,13 @@
 - what does it tell us?
 - what can we build with it?
 - how will that address your challenge?
+
+#### How can we gather more data to help provide more feeding spaces for pollen and nectar feeders?
+
+- what data is there?
+- who owns it?
+- how can we make it open?
+- what can we join it up with?
+- what does it tell us?
+- what can we build with it?
+- how will that address your challenge?
