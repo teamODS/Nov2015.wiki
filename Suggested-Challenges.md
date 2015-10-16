@@ -1,10 +1,11 @@
-We are interested to hear about any challenges you face.  Below is a list of themes and suggested challenges submitted. Please email us at opendata@edinburgh.gov.uk we'll list your suggestions.
+We are interested to hear about any challenges you face.  Below is a list of themes and suggested challenges submitted, so far, divided into themes. 
+
+Please email us at opendata@edinburgh.gov.uk we'll list your suggestions.
 
 *[HEALTH](https://github.com/teamODS/Nov2015/wiki/Health)*
 
 
-**ENVIRONMENT**
- * How can we encourage people to collect more information about species in the city.
+*[ENVIRONMENT](https://github.com/teamODS/Nov2015/wiki/Environment)*
 
 **TRANSPORT**
  * How can we reduce the number of road accidents for the at most risk age groups.
