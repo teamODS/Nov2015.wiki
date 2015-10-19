@@ -2,7 +2,7 @@
 
 09.30 – 10.00 Registration and tea/coffee
 
-10.00 – 11.20
+10.00 – 11.05
 * Introduction: Welcome and housekeeping
 * Keynote speaker: Rowena Simpson – Scottish Government
 * Keynote speaker: Mark Braggins – Hampshire Hub #opendatacamp
