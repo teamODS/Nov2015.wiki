@@ -2,4 +2,4 @@
    
 * How to make it possible for people who have been supported by Council services to stay safe?
     
-When considering these challenges and other, bear in mind the questions posed on the [suggested challenges homepage](https://github.com/teamODS/Nov2015/wiki/Suggested-Challenges).
+When considering these challenges and others, bear in mind the questions posed on the [suggested challenges homepage](https://github.com/teamODS/Nov2015/wiki/Suggested-Challenges).
