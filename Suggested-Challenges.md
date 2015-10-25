@@ -12,7 +12,7 @@ Please email us at opendata@edinburgh.gov.uk we'll list your suggestions.
 * [Transport](https://github.com/teamODS/Nov2015/wiki/Transport)
 
 When considering the individual challenges, please bear in mind these questions:
-- what data is there?
+- what data is there available to support the challenge?
 - who owns it?
 - how can we make it open?
 - what can we join it up with?
