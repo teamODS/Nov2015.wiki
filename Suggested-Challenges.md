@@ -1,6 +1,6 @@
 We are interested to hear about any challenges you face.
 
-These may relate your role as a service provider or as a user of others' services. What gets in the way of good service? What are the barriers to improving - and the opportunities for improvement.
+These may relate your role as a service provider or as a user of others' services. What gets in the way of good service? What are the barriers to improving? We aren't looking for solutions at this stage: we'll tackle those over the weekend - just spell out what the challenges for now.
 
 Below is a list of themes which link to some specific challenges submitted so far. 
 
