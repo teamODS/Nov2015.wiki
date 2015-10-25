@@ -3,4 +3,4 @@
 
 * How can someone create a custom view of arts activities in which they are interested - a sort of [curated calendar](https://github.com/CodeTheCity/aberdeen2014/wiki/Project-Idea---Curated-Calendars)?
 
-When considering these challenges and other, bear in mind the questions posed on the [suggested challenges homepage](https://github.com/teamODS/Nov2015/wiki/Suggested-Challenges).
+When considering these challenges and others, bear in mind the questions posed on the [suggested challenges homepage](https://github.com/teamODS/Nov2015/wiki/Suggested-Challenges).
