@@ -11,7 +11,7 @@
 **11.05 – 11.20** Coffee and Expo (showcase of companies who work with open data)
 
 **11.20 – 13:00**
-**Lighting Talk:** Edinburgh Prewired Club - CodeRail
+**Lighting Talk:** Edinburgh Prewired Club - RailCode
 **Session 1:** Preparing for Saturday challenge sessions
 
 **13.00 – 13.30** Lunch and Expo
